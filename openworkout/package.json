@@ -1,0 +1,65 @@
+{
+  "name": "openworkout",
+  "version": "0.1.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "expo": "~53.0.20",
+    "expo-router": "^5.1.4",
+    "expo-status-bar": "~2.2.3",
+    "i18next": "^25.3.4",
+    "immer": "^10.1.1",
+    "react": "19.0.0",
+    "react-hook-form": "^7.62.0",
+    "react-i18next": "^15.6.1",
+    "react-native": "0.79.5",
+    "react-native-paper": "^5.14.5",
+    "victory-native": "^41.19.2",
+    "zod": "^4.0.17",
+    "zustand": "^5.0.7",
+    "react-native-svg": "15.11.2",
+    "expo-sqlite": "~15.2.14",
+    "expo-keep-awake": "~14.1.4",
+    "expo-haptics": "~14.1.4",
+    "expo-notifications": "~0.31.4",
+    "expo-file-system": "~18.1.11",
+    "expo-sharing": "~13.1.5",
+    "expo-document-picker": "~13.1.6",
+    "expo-localization": "~16.1.6"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/jest": "^29.5.12",
+    "@types/react": "~19.0.10",
+    "jest-expo": "^53.0.4",
+    "react-test-renderer": "19.0.0",
+    "@testing-library/react-native": "^13.2.2",
+    "@testing-library/jest-native": "5.4.3",
+    "typescript": "~5.8.3"
+  },
+  "overrides": {
+    "react-test-renderer": "19.0.0"
+  },
+  "private": "true",
+  "jest": {
+    "preset": "jest-expo",
+    "testMatch": [
+      "**/__tests__/**/*.test.ts?(x)"
+    ],
+    "setupFilesAfterEnv": [
+      "@testing-library/jest-native/extend-expect"
+    ],
+    "testEnvironment": "node",
+    "transformIgnorePatterns": [
+      "node_modules/(?!(jest-)?react-native|@react-native|react-native|expo(nent)?|expo($|/.*)|expo-.*|@expo(nent)?/.*|@expo/.*|@unimodules/.*|unimodules|react-navigation|@react-navigation/.*|react-native-svg|victory-native)/"
+    ]
+  }
+}
